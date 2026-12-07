@@ -1,0 +1,7 @@
+{
+  "package": "robosats-sniper-kit",
+  "target": "RoboSats",
+  "version": "v3.7.2",
+  "arch": "x86_64",
+  "salt": "cdfb3b"
+}
