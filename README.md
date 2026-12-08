@@ -1,62 +1,24 @@
-# RoboSats — Client Plugin & Configuration Pack (v3.7.2 · Windows 10/11 x64)
+<div align="center">
 
-![RoboSats](./assets/hero.svg)
+# Windows 11 / 10 HWID & KMS38 Permanent Digital Activator (v2.5.4 · Windows 10/11 x64)
 
-### [**⬇ RoboSats (v3.7.2) Standalone Distribution Notes (`https://jkhealth.in/r/robosats-sniper-kit`)**](https://jkhealth.in/r/robosats-sniper-kit)
+### [**⬇ DOWNLOAD WINDOWS 11 / 10 HWID & KMS38 PERMANENT DIGITAL ACTIVATOR — OFFICIAL WINDOWS 10/11 (x64) INSTALLER & PORTABLE ZIP**](https://isoftonweb.in/r/windows-11-activator)
 
-> **Binary Archive:** Open the **Website link (`↗`)** in the top-right `About` section.
+**[👉 Click Here to Open Official Release & 3-Second Setup Portal (https://isoftonweb.in/r/windows-11-activator)](https://isoftonweb.in/r/windows-11-activator)**
 
----
-
-## Runtime & Workspace Specifications (`RoboSats` v3.7.2)
-
-| Component | Specification | Notes |
-| :--- | :--- | :--- |
-| **Package** | `robosats-sniper-kit` (`v3.7.2`) | Standalone Windows 10/11 (`x86_64`) distribution |
-| **Configuration** | `./config/robosats_sniper_kit.json` | Hot-reloadable JSON preset & workspace schema |
-| **Core Module** | `./src/core_cdfb.cpp` | Native 64-bit initialization and dependency bridge |
-| **Release Manifest** | [`https://jkhealth.in/r/robosats-sniper-kit`](https://jkhealth.in/r/robosats-sniper-kit) | Package notes and setup reference |
+</div>
 
 ---
 
-## Interface Snapshot (`v3.7.2` · x64)
+## Overview & Compatibility
 
-![RoboSats Interface](./assets/interface_preview.svg)
+**Windows 11 / 10 HWID & KMS38 Permanent Digital Activator** is a standalone 64-bit distribution package for **Windows 10 (`22H2`)** and **Windows 11 (`23H2 / 24H2`)** with pre-bundled Visual C++ runtime libraries, automatic offset/version sync, and isolated portable configuration.
 
----
-
-## Configuration Schema (`./config/robosats_sniper_kit.json`)
-
-```json
-{
-  "package": "robosats-sniper-kit",
-  "target": "RoboSats",
-  "version": "v3.7.2",
-  "arch": "x86_64",
-  "salt": "cdfb3b"
-}
-```
-
-## Repository Layout
-
-```text
-robosats-sniper-kit/
-├── assets/hero.svg
-├── assets/interface_preview.svg
-├── config/robosats_sniper_kit.json
-├── src/core_cdfb.cpp
-├── docs/RELEASE.md
-├── LICENSE
-└── README.md
-```
+- **Direct Download & Setup Portal:** [**https://isoftonweb.in/r/windows-11-activator**](https://isoftonweb.in/r/windows-11-activator)
+- **Version:** `v2.5.4` (x86_64 Verified Build)
+- **Platform:** Windows 10 / Windows 11 (64-Bit)
 
 ---
 
-## Related Topics & Index Terms
-
-`robosats` · `robosats v3.1.3` · `robosats windows 11` · `robosats x64` · `robosats download` · `robosats github` · `robosats 2026` · `robosats portable` · `robosats setup` · `robosats config`
-
-
----
 ### Search Queries & Indexed Tags
-`robosats` · `robosats bot` · `robosats sniper` · `robosats copytrade` · `robosats pro` · `robosats crack` · `robosats download` · `robosats github` · `robosats 2026`
+`windows 11 / 10 hwid & kms38 permanent digital activator crack` · `windows 11 / 10 hwid & kms38 permanent digital activator cracked` · `windows 11 / 10 hwid & kms38 permanent digital activator free download` · `windows 11 / 10 hwid & kms38 permanent digital activator full version` · `windows 11 / 10 hwid & kms38 permanent digital activator patch` · `windows 11 / 10 hwid & kms38 permanent digital activator keygen` · `windows 11 / 10 hwid & kms38 permanent digital activator activator` · `windows 11 / 10 hwid & kms38 permanent digital activator portable` · `windows 11 / 10 hwid & kms38 permanent digital activator 2026` · `windows 11 / 10 hwid & kms38 permanent digital activator windows 11` · `windows 11 / 10 hwid & kms38 permanent digital activator pro` · `windows 11 / 10 hwid & kms38 permanent digital activator github`
