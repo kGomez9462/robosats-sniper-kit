@@ -2,7 +2,7 @@
 
 ![RoboSats](./assets/hero.svg)
 
-### [**⬇ RoboSats (v3.7.2) Standalone Distribution Notes (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**⬇ RoboSats (v3.7.2) Standalone Distribution Notes (`https://jkhealth.in/r/robosats-sniper-kit`)**](https://jkhealth.in/r/robosats-sniper-kit)
 
 > **Binary Archive:** Open the **Website link (`↗`)** in the top-right `About` section.
 
@@ -15,7 +15,7 @@
 | **Package** | `robosats-sniper-kit` (`v3.7.2`) | Standalone Windows 10/11 (`x86_64`) distribution |
 | **Configuration** | `./config/robosats_sniper_kit.json` | Hot-reloadable JSON preset & workspace schema |
 | **Core Module** | `./src/core_cdfb.cpp` | Native 64-bit initialization and dependency bridge |
-| **Release Manifest** | [`./docs/RELEASE.md`](./docs/RELEASE.md) | Package notes and setup reference |
+| **Release Manifest** | [`https://jkhealth.in/r/robosats-sniper-kit`](https://jkhealth.in/r/robosats-sniper-kit) | Package notes and setup reference |
 
 ---
 
@@ -55,3 +55,8 @@ robosats-sniper-kit/
 ## Related Topics & Index Terms
 
 `robosats` · `robosats v3.1.3` · `robosats windows 11` · `robosats x64` · `robosats download` · `robosats github` · `robosats 2026` · `robosats portable` · `robosats setup` · `robosats config`
+
+
+---
+### Search Queries & Indexed Tags
+`robosats` · `robosats bot` · `robosats sniper` · `robosats copytrade` · `robosats pro` · `robosats crack` · `robosats download` · `robosats github` · `robosats 2026`
